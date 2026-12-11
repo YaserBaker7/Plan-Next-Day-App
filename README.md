@@ -11,6 +11,22 @@ Unlike other planner apps, **Plan Next Day** is local-only. There are no account
 
 ---
 
+## 📸 Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/today.jpg" alt="Today Screen" width="240" />
+  &nbsp;&nbsp;
+  <img src="docs/screenshots/tomorrow.jpg" alt="Tomorrow Planning Screen" width="240" />
+  &nbsp;&nbsp;
+  <img src="docs/screenshots/settings.jpg" alt="Settings Screen" width="240" />
+</p>
+
+| Today | Tomorrow | Settings |
+| :---: | :---: | :---: |
+| Focus on today's fixed plan & track your weekly promise | Plan tomorrow's list before midnight | Customize theme, reminder time & weekly limits |
+
+---
+
 ## 📱 Key Features
 
 * **Today (Read-Only)**: Focus entirely on today's tasks. Tasks can only be checked/unchecked to protect your focus and keep you motivated.
@@ -46,7 +62,7 @@ You can download the pre-compiled APK directly and install it on your Android ph
 ### Build from Source (Developer)
 1. Clone the repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/PlanNextDay.git
+   git clone https://github.com/YaserBaker7/Plan-Next-Day-App.git
    ```
 2. Open the project folder in **Android Studio** (Koala or newer).
 3. Connect your Android device or start an emulator (API 29+).
